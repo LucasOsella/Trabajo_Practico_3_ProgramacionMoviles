@@ -16,10 +16,25 @@
         android:name="com.example.trabajopractico3.ui.gallery.GalleryFragment"
         android:label="@string/listar"
         tools:layout="@layout/fragment_gallery" />
+    <fragment
+        android:id="@+id/busquedaFragment"
+        android:name="com.example.trabajopractico3.ui.busqueda.BusquedaFragment"
+        android:label="fragment_busqueda"
+        tools:layout="Buscar Producto" >
+        <action
+            android:id="@+id/action_busquedaFragment_to_detalle_ProductoFragment"
+            app:destination="@id/detalle_ProductoFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/detalle_ProductoFragment"
+        android:name="com.example.trabajopractico3.ui.busqueda.Detalle_ProductoFragment"
+        android:label="Detalle del Producto"
+        tools:layout="@layout/fragment_detalle__producto" />
 
     <fragment
         android:id="@+id/nav_slideshow"
         android:name="com.example.trabajopractico3.ui.slideshow.SlideshowFragment"
         android:label="@string/salir"
         tools:layout="@layout/fragment_slideshow" />
+
 </navigation>

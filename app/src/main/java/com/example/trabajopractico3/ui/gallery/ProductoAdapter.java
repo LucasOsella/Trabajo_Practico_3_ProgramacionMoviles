@@ -19,7 +19,6 @@ public class ProductoAdapter extends RecyclerView.Adapter<ProductoAdapter.ViewHo
     private ArrayList<Producto> lista;
     private Context context;
     private LayoutInflater layoutInflater;
-
     public ProductoAdapter(ArrayList<Producto> lista, LayoutInflater layoutInflater, Context context) {
         this.lista = lista;
         this.context= context;

@@ -12,9 +12,15 @@
             android:id="@+id/nav_gallery"
             android:icon="@drawable/lista"
             android:title="Listar" />
+
+        <item
+            android:id="@+id/busquedaFragment"
+            android:icon="@drawable/busqueda"
+            android:title="Busqueda" />
         <item
             android:id="@+id/nav_slideshow"
             android:icon="@drawable/cerrarventana"
             android:title="Salir" />
+
     </group>
 </menu>
